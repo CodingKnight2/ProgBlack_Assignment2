@@ -1,4 +1,3 @@
-# Getting started
 ## What is typescript?
 Typescript is a programming language that builds off javascript but has more well defined datatypes and structures available.
 These offer a range of benefits including:
@@ -32,16 +31,5 @@ Here is a quick video to learn how typescript is used and a brief section reinfo
 [video](https://www.youtube.com/watch?v=pmrGgYB8VLU)
 This covers how interface and type are used which can be helpful for securing your code and ensuring correct typing
 
-### Types
-Simply put using the `type` keword allows for a new customisable datatype to be created. A perfect example of this would be when we want a limited number of possible options for a variable to take. Takeing our previous erroneous example if we had made a type, status
-```
-type status = 'Admin'|'Member' // variables of the status type will only take 'Admin' or 'Member'
-let UserStatus: status = 'Admin' // if 'admin' were typed here an error would be shown
-...
-if (status === "Admin") {
-    ... // Now runs correctly as status MUST take 'Admin' or 'Member' 
-}
-
-```
-###
-### Compilation into js
+## is it worth learning?
+Definitely! Especially if you already know javascript or want to get into web or app development. The amount of structure that types and interfaces can bring to your code cannot be understated and it is used widely for those properties. It has a fairly low barrier to entry but also extremely high capabilities so I'd recommnend it for any app/web development 
