@@ -1,0 +1,3 @@
+## Entry 3
+
+To try and alleviate my previous problems using react I turned to tutorials and the react docs which were extremely helpful and I learnt a lot about the library. I started with the tic-tac-toe project that react docs provided on their website. This taught be a bit about the UseState hook in react and the difference between states and properties. **It also confirmed what I read when researching alternatives to react, that react has significant emphasis on immutability.???** Then I watched [this](https://www.youtube.com/watch?v=CgkZ7MvWUAA) video which gave me a very in depth understanding of react

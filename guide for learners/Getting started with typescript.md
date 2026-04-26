@@ -29,7 +29,7 @@ if (status === "Admin") {
 ## Introduction to typescipt
 Here is a quick video to learn how typescript is used and a brief section reinforcing why it can be helpful instead of javascript
 [video](https://www.youtube.com/watch?v=pmrGgYB8VLU)
-This covers how interface and type are used which can be helpful for securing your code and ensuring correct typing
+This covers how interface and type are used which can be helpful for securing your code and ensuring correct typing.
 
 ## is it worth learning?
-Definitely! Especially if you already know javascript or want to get into web or app development. The amount of structure that types and interfaces can bring to your code cannot be understated and it is used widely for those properties. It has a fairly low barrier to entry but also extremely high capabilities so I'd recommnend it for any app/web development 
+Definitely! Especially if you already know javascript or want to get into web or app development. The amount of structure that types and interfaces can bring to your code cannot be understated and it is used widely for those properties. It has a fairly low barrier to entry but also extremely high capabilities so I'd recommnend it for any app/web development.
