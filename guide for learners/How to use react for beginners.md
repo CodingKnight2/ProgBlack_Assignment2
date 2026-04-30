@@ -37,7 +37,7 @@ Also note: There will be overlap between all the tutorials given how interconnec
 
 |Language | Video tutorial | written tutorial/docs |
 |---|---|---|
-| javascript | https://www.youtube.com/watch?v=W6NZfCO5SIk | https://www.w3schools.com/js/ |
+| javascript | https://www.youtube.com/watch?v=W6NZfCO5SIk https://www.youtube.com/watch?v=m55PTVUrlnA| https://www.w3schools.com/js/ |
 | HTML | https://www.youtube.com/watch?v=qz0aGYrrlhU | https://www.w3schools.com/html/ |
 | CSS | https://www.youtube.com/watch?v=wRNinF7YQqQ | https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics |
 
@@ -72,6 +72,10 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 - If you are really stuck then [stack overflow](https://stackoverflow.com/questions) may already have your question asked by someone else and there is also the [subreddit](https://www.reddit.com/r/reactjs/) where you can post questions 
 - Keep in mind the [react docs](https://react.dev/) are also available for checking APIs and methods
+- [This video](https://www.youtube.com/watch?v=QhSXNY8sy_0) explains the typically architecture you are likely to see within a react project, organising you code!<a href="http://www.youtube.com/watch?feature=player_embedded&v=QhSXNY8sy_0
+" target="_blank"><img src="http://img.youtube.com/vi/QhSXNY8sy_0/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
 
 </details>
 
@@ -96,9 +100,11 @@ However all the hooks serve a unique purpose and it is recommended to become fam
 You can also **define your own hooks** in javascript 
 Another important concept to learn is props vs states
 
+[Need help with hooks?](https://www.youtube.com/watch?v=xfKYYRE6-TQ&t=2s) This video has all the react hooks in detail for future reference with some have up to 10 mins dedicated to them
 
 ### XML
-Instead of having a html file with javascript referenced instead react interacts with the DOM through snippets in javascript XML which shares a similar syntax to html with lots of ```< >``` enclosing components and elements however the javascript can easily be referenced again using ```{ }```.  
+ Without react you would have a html file with javascript referenced but instead react interacts with the DOM through snippets in javascript XML which shares a similar syntax to html with lots of ```< >``` enclosing components and elements however the javascript can easily be referenced again using ```{ }```.  
+[Still confused on javascript xml?](https://www.w3schools.com/xml/xml_whatis.asp)
 
 ---
 ## Is it worth learning?
